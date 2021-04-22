@@ -1,5 +1,3 @@
-# DetailsList
-
 ## Define Items
 ```fsharp
 type TimeEntry = {
