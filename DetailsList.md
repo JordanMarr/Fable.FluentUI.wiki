@@ -14,7 +14,7 @@ let entries : TimeEntry list = getTimeEntries()
 
 ## Define Columns Array
 ```fsharp
-let columns : DetailsList.IColumn<EntryView> array = [|
+let columns : DetailsList.IColumn<TimeEntry> array = [|
     DetailsList.Column("DATE", "Date", (fun e -> str (e.Date.ToShortDateString())), maxWidth = 100)
     DetailsList.Column("TASK", "Task", (fun e -> str e.Task), maxWidth = 400)
     DetailsList.Column("Project", "Project", (fun e -> str e.Project))
