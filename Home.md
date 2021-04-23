@@ -7,3 +7,5 @@ Welcome to the Fable.FluentUI wiki!
   - [Icons](Icons)
 - ItemLists
   - [DetailsList](DetailsList)
+- Surfaces
+  - [Dialog](Dialog)
