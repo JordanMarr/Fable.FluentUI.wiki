@@ -11,3 +11,4 @@ Welcome to the Fable.FluentUI wiki!
   - [DetailsList](DetailsList)
 - Surfaces
   - [Dialog](Dialog)
+  - [Panel](Panel)
