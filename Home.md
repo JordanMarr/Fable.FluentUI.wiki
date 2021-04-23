@@ -5,6 +5,8 @@ Welcome to the Fable.FluentUI wiki!
   - [Buttons](Buttons)
 - Content
   - [Icons](Icons)
+- GalleriesPickers
+  - [DatePicker](DatePicker)
 - ItemLists
   - [DetailsList](DetailsList)
 - Surfaces
